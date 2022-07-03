@@ -1,1 +1,4 @@
-Welcome to the near wiki!
+# Near
+
+## Meeting Minutes
+[2022_07_03](https://github.com/postech-dao/near/wiki/%5Bmeeting-minutes%5D-2022_07_03)
