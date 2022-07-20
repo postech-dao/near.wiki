@@ -1,4 +1,3 @@
-#Token 모델 (FT, NFT) (ex. ERC20 link token specification)
 - to do list
 - [x] wiki 페이지 만들기
 - [x] 개념 정의
