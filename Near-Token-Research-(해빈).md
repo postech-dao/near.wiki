@@ -1,0 +1,1 @@
+https://nomicon.io/Standards/Tokens/FungibleToken/Core
