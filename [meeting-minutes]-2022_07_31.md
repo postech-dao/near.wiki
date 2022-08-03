@@ -60,7 +60,7 @@ Team off-Topic 스레드를 사용하는 것으로 결정. 추가적으로 Launc
      - 해빈님이 조사한 자료 있다면 그거 포함해서 하기.
      - 은성님 자료까지.
 
-#7. Action Item
+# 7. Action Item
  - 병준님 : 빌드 오류 해결법 공유
  - 병준님 : 인터렉트 테스트 최대한 빨리 완료하기
  - Research TODO : NEAR Account Model
