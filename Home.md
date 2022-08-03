@@ -12,7 +12,9 @@
 ## Research
 
 ### Near Token Research
- -[은성](https://github.com/postech-dao/near/wiki/NEAR-Token-research-(%EC%9D%80%EC%84%B1))
+ -[은성님](https://github.com/postech-dao/near/wiki/NEAR-Token-research-(%EC%9D%80%EC%84%B1))
+ -[경민님](https://github.com/postech-dao/near/wiki/NEAR-Token-research-(%EA%B2%BD%EB%AF%BC))
+ -[해빈님](https://github.com/postech-dao/near/wiki/Near-Token-Research-(%ED%95%B4%EB%B9%88))
 
 ## Dev
 
