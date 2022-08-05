@@ -43,6 +43,15 @@ allowance () 함수 : 허용 기능으로 누군가가 시스템을 속이고 �
 </div>
 </details>
 
+ERC-20의 문제점: https://ihodl.com/analytics/2018-10-04/whats-wrong-erc-20-token/
+
+Ethereum의 port로 디자인했던 NEP21대신 새로운 Fungible Token Core Standard NEP-14: https://github.com/near/NEPs/discussions/146
+The New and Imporved Fungible Token Standard(NEP-141) had arrived: https://learn.figment.io/tutorials/stake-fungible-token
+Fungible Token Metadata : https://nomicon.io/Standards/Tokens/FungibleToken/Metadata, https://github.com/near/NEPs/discussions/148
+
+NFT: https://github.com/near-examples/NFT, https://github.com/near/NEPs/discussions/171
+
+
 # Specification
 
 # Security
