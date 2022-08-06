@@ -28,12 +28,18 @@ ERC-20 토큰은 [스마트 계약](http://wiki.hash.kr/index.php/%EC%8A%A4%EB%A
 ***
 
 ### 규칙
-totalSupply () 함수: 총발행량을 말하며, 총발행량은 토큰이 총 몇 개나 있는지 알려주고 생성되어 순황에 사용할 수 있는 토큰 수를 지정한다.
-transfer() 함수 : 송금을 말하며, 이 함수를 통해 토큰을 총 발행 주소에서 개인 계정으로 송금할 수 있다. 초기 토큰 배포를 지정된 지갑으로 실행한다. 이 함수는 ICO 토큰이 일반적으로 ERC-20 토큰이다.
-balanceOf () 함수 : 잔액을 말하며, 계정에 있는 토큰을 반환하고, 모든 지갑의 토큰 균형을 추적한다.
-transferFrom () 함수 : 사용자는 송금 기능을 사용하여 측정 토큰을 사용자가 전송하고 교환한 수 있다. 이 함수는 지갑 주소, 수령인, 송금액을 얻은 중개인처럼 작동한 다음 거래를 수행한다.
-approve () 함수 : 승인 기능은 사람들이 위조 토큰을 만드는 것을 방지한다. 토큰의 총 발행 양을 확인해 트랜잭션을 허용하거나 거부하고, 최대 토큰 수를 유지 관리하고 어떤 지갑에 어떤 토큰이 있는지 추적한다.
-allowance () 함수 : 허용 기능으로 누군가가 시스템을 속이고 본인이 소유한 것보다 더 많은 토큰을 보내고자 하는 상황일 때, 허용 기능 덕분에 사용자들은 자신들이 가진 것보다 더 많은 토큰을 보낼 수 없다. 거래가 이루어지면 취소된다. 모든 트랜잭션은 트랜잭션이 실행되기 전에 유효한지 이중으로 확인된다.
+`totalSupply` : 총발행량을 말하며, 총발행량은 토큰이 총 몇 개나 있는지 알려주고 생성되어 순황에 사용할 수 있는 토큰 수를 지정한다.
+
+`transfer` : 송금을 말하며, 이 함수를 통해 토큰을 총 발행 주소에서 개인 계정으로 송금할 수 있다. 초기 토큰 배포를 지정된 지갑으로 실행한다. 이 함수는 ICO 토큰이 일반적으로 ERC-20 토큰이다.
+
+`balanceOf` : 잔액을 말하며, 계정에 있는 토큰을 반환하고, 모든 지갑의 토큰 균형을 추적한다.
+
+`transferFrom` : 사용자는 송금 기능을 사용하여 측정 토큰을 사용자가 전송하고 교환한 수 있다. 이 함수는 지갑 주소, 수령인, 송금액을 얻은 중개인처럼 작동한 다음 거래를 수행한다.
+
+`approve` : 승인 기능은 사람들이 위조 토큰을 만드는 것을 방지한다. 토큰의 총 발행 양을 확인해 트랜잭션을 허용하거나 거부하고, 최대 토큰 수를 유지 관리하고 어떤 지갑에 어떤 토큰이 있는지 추적한다.
+
+`allowance` : 허용 기능으로 누군가가 시스템을 속이고 본인이 소유한 것보다 더 많은 토큰을 보내고자 하는 상황일 때, 허용 기능 덕분에 사용자들은 자신들이 가진 것보다 더 많은 토큰을 보낼 수 없다. 거래가 이루어지면 취소된다. 모든 트랜잭션은 트랜잭션이 실행되기 전에 유효한지 이중으로 확인된다.
+
 ### 선택적 규칙
 선택적 규칙은 모든 사람의 편의를 위해 존재한다. 이 옵션들은 토큰, 심볼 및 10진법 규칙이다. 토큰의 이름은 사람들이 어떤 토큰을 다루고 있는지 알 수 있도록 도와주는 역할을 한다. 싸이클린의 ERC-20 토큰 이름은 CyClean이다. 싸이클린의 심볼은 CCL이며, Dobitrade와 HitBTC에서 이러한 방식으로 표시되어 있다. 마지막으로 10진법 규칙이 있다. 이는 토큰을 몇 개의 10진수로 나눌 수 있는지를 알려준다. 싸이클린 토큰은 18개의 소수점으로 나눌 수 있다. 10진수 값이 0이면 토큰이 분리되지 않는다.
 
@@ -43,7 +49,38 @@ allowance () 함수 : 허용 기능으로 누군가가 시스템을 속이고 �
 </div>
 </details>
 
-ERC-20의 문제점: https://ihodl.com/analytics/2018-10-04/whats-wrong-erc-20-token/
+# Security
+
+## Problem of ERC-20
+5년전의 자료이며 솔루션이 존재함
+NEAR 141의 등장 배경에 대해 설명하기 위한 내용임
+
+### 1. Lack of transaction handling
+ERC20 토큰에서 transaction을 진행하는 두가지 방법은 다음과 같음      
+1. `transfer` function      
+2. `approve` + `transferFrom` mechanism
+
+`transfer` funtion의 경우 recipient에게 transactio이 발생했다는 사실을 알리지 않는다. 결과적으로 unhandled transactions과 money losses라는 문제가 발생한다.[[illustration]](https://docs.google.com/document/d/1Feh5sP6oQL1-1NHi-X1dbgT3ch2WdhbXRevDN681Jv4/edit)
+따라서 recipient가 contract 자체인 경우에 사용자들은 `approve` + `transferFrom` mechanism을 이용하여 token을 transfer해야 한다. 반면 recipient가 개인 사용자인 경우에 사용자는 `transfer`을 통해 token을 transfer해야 한다. 만약 사용자가 경우에 맞지 않는 방법을 고른다면 contractrk 해당 transcaction을 인식하지 못하고 token은 get  stuck inside contrat하게 될 것이다. 이러한 문제로 인해 최소 $4000,000의 손실이 있었다.
+
+### 2. `approve` + `transferFrom` mechanism is potentially insecure. Reapporval attack
+`approve` + `transferFrom` mechanism은 double spents를 허용한다. 
+
+### The solution-ERC223 token standard
+The [ERC #223](https://github.com/ethereum/EIPs/issues/223) token standard was specially developed to solve issues of the ERC #20 token standard.
+
+The most technically advanced developers who understand the problem already use the new token standard.
+
+Fortunately, Bittrex exchange has restandardized its deposit contracts to be ERC223 compliant. ([Source](https://twitter.com/ramikawach/status/897496228056911872))
+
+
+
+### Reference
+https://ihodl.com/analytics/2018-10-04/whats-wrong-erc-20-token/       
+https://dexaran820.medium.com/previously-described-at-erc20-critical-problems-medium-article-db616c84acc1       
+https://brunch.co.kr/@delight412/224(원문: https://www.dapp.com/article/what-do-ercs-do-looking-at-erc-20-erc-721-and-more)      
+
+
 
 Ethereum의 port로 디자인했던 NEP21대신 새로운 Fungible Token Core Standard NEP-14: https://github.com/near/NEPs/discussions/146
 The New and Imporved Fungible Token Standard(NEP-141) had arrived: https://learn.figment.io/tutorials/stake-fungible-token
@@ -54,7 +91,7 @@ NFT: https://github.com/near-examples/NFT, https://github.com/near/NEPs/discussi
 
 # Specification
 
-# Security
+
 
 # Example
 
