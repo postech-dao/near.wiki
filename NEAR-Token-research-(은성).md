@@ -30,8 +30,10 @@
   - ERC721은 이더리움에서 제공하는 대체 불가능한 토큰(non-fungible token)에 대한 표준 프로토콜이다. ERC721을 기반으로 발행된 토큰 들은 각각이 고유한 가치를 지니며, 다른 metadata를 지닌다. 이러한 특징 덕분에 NFT에 저장된 디지털 정보는 고유성이 입증되며, NFT는 디지털 자산의 증명서 역할로 쓰일 수 있다는 평가를 받는다.
 
 - NEP-141 (FT)
-  - w
+  - https://nomicon.io/Standards/Tokens/FungibleToken/Core
+
 - NEP-178 (NFT)
-  - NEAR에서 제공하는 NFT 토큰 발행을 위한 표준 프로토콜. 이더리움의 ERC-721과 유사하다. 
+  - NEAR에서 제공하는 NFT 토큰 발행을 위한 표준 프로토콜. 이더리움의 ERC-721과 유사하다. (NEAR의 기존 NFT 표준은 NEP-4 였는데 NEP-178로 업데이트 되었음.)
+  - https://nomicon.io/Standards/Tokens/NonFungibleToken/ApprovalManagement#1-simple-approval
 
  
