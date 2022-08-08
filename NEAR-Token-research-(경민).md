@@ -120,18 +120,21 @@ standardizing contrat metadata가 필요한 이유는 다음과 같다.
  - Token total supply queries
 
 ### Fungible Token API
+https://github.com/near/NEPs/discussions/146#discussioncomment-298943
 
 ### You Can Have Your STAKE and Trade It Too
 You Can Have Your STAKE and Trade It Too: https://learn.figment.io/tutorials/stake-fungible-token-nep141
 
 ### Fungible Token Event
 
+
 ### Fungible Token Metadata
 
-## Non Fungible Tokens
+https://nomicon.io/Standards/Tokens/FungibleToken/Metadata, https://github.com/near/NEPs/discussions/148. 
+https://docs.rs/near-contract-standards/latest/near_contract_standards/index.html
 
-The New and Imporved Fungible Token Standard(NEP-141) had arrived: https://learn.figment.io/tutorials/stake-fungible-token.     
-Fungible Token Metadata : https://nomicon.io/Standards/Tokens/FungibleToken/Metadata, https://github.com/near/NEPs/discussions/148.     
+## Non Fungible Tokens
+  
 NFT: https://github.com/near-examples/NFT, https://github.com/near/NEPs/discussions/171
 
 
