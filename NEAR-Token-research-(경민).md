@@ -85,7 +85,44 @@ https://brunch.co.kr/@delight412/224 [(원문)](https://www.dapp.com/article/wha
 
 ## NEP141-Fungible Token
 
-Ethereum의 port로 디자인했던 NEP21대신 새로운 Fungible Token Core Standard NEP-14: https://github.com/near/NEPs/discussions/146
+Ethereum의 port로 디자인했던 NEP21대신 새로운 [Fungible Token Core Standard NEP-141](https://github.com/near/NEPs/discussions/146)
+
+Starting from a clean state, NEAR has the opportunity to learn from ERC-20 mistakes and build a superior FT solution that provides a better developer and user experience that aligns with NEAR's platform and vision. 
+
+### Nep-141 Advantages:Less is More 
+NEP-141이 NEP-21에 superior한 이유는 
+ - Simple for users
+ - Simple for developers
+ - Much more efficient and cheper
+
+Trasfer는 한번의 function cal로 실행되는데 실행가능한 transfer mechanism에는 2가지가 있다. 첫번째로는 **user receiver accounts**를 target하는 transfer function이다. 이는 기존의 NEP-21의 transfer function과 같은데 차이점은 NEP-141이 transfer에 대한 memo기능을 추가했다는 것이다. 두번째는 **contract receiver accounts**를 target으로 하는 transfer call이다. allow + transfer_from mechanism을 따랐던 NEP-21에서 allowance부붑을 삭제함으로서 superior해졌다. 
+
+결과적으로 UX flaw를 없애고 contract storage 사용을 최적화 할 수 있었다. NEAR의 storage staking costs 때문에 NEP-21은 sender에게 track allowances를 위한 storage를 cover 할 수 있을 정도의 충분한 deposit을 attach할 것을 요구했다. 더 복잡한 문제는 storage staking cost은 contract implementation에 기반하여 게약마다 다르다는 것이다. 
+
+In addition, this adds overhead and costs to each transfer workflow while providing no value. NEP-141 simplifies and optimizes the UX and workflows to transfer tokens to contracts. Furthermore, removing all this complexity, makes it simpler for developers to implement and integrate. The overall mental model is easier to grasp and understand.
+
+### Fungible Token Core Standard
+NEP-141은 token transfer에 초점을 둔 "core" standard API를 정의한다. 완전한 FT 솔루션은 아니지만 최소한 다음의 2가지 standard를 개발에 목적으로 두었다.     
+1. Account registration
+2. Contract metadata.     
+token burning과 minting을 정의하기 위해 추가적인 standard와 extension이 필요하다. 전반적인 standard design strategy는 divide and conquer approach를 사용한다. 모든 case와 edge case를 포함하는 하나의 거대한 standard를 정의하는 것 대신에 작고 집중화된 API로 나누어 standard를 접근한다. ㅓ
+
+standardizing contrat metadata가 필요한 이유는 다음과 같다. 
+
+- Standard metadata makes it simpler and smoother for wallet and application integration
+- Standard metadata is used for presentation and build UI
+- Standard metadata can be used to discover supported extensions and interfaces on contracts
+
+... a picture says a thousand words ... NEP-141 core elevator pitch is:
+ - Simple transfers
+ - Reactive transfer calls to contract recipient with support for refunds
+ - Account token balance queries
+ - Token total supply queries
+
+### Fungible Token API
+
+### You Can Have Your STAKE and Trade It Too
+You Can Have Your STAKE and Trade It Too: https://learn.figment.io/tutorials/stake-fungible-token-nep141
 
 ### Fungible Token Event
 
@@ -93,9 +130,8 @@ Ethereum의 port로 디자인했던 NEP21대신 새로운 Fungible Token Core St
 
 ## Non Fungible Tokens
 
-The New and Imporved Fungible Token Standard(NEP-141) had arrived: https://learn.figment.io/tutorials/stake-fungible-token
-Fungible Token Metadata : https://nomicon.io/Standards/Tokens/FungibleToken/Metadata, https://github.com/near/NEPs/discussions/148
-
+The New and Imporved Fungible Token Standard(NEP-141) had arrived: https://learn.figment.io/tutorials/stake-fungible-token.     
+Fungible Token Metadata : https://nomicon.io/Standards/Tokens/FungibleToken/Metadata, https://github.com/near/NEPs/discussions/148.     
 NFT: https://github.com/near-examples/NFT, https://github.com/near/NEPs/discussions/171
 
 
