@@ -8,6 +8,7 @@
  - [2022-07-24](https://github.com/postech-dao/near/wiki/%5Bmeeting-minutes%5D-2022_07_24)
  - [2022-07-25](https://github.com/postech-dao/near/wiki/%5Bmeeting-minutes%5D-2022_07_25)
  - [2022-07-31](https://github.com/postech-dao/near/wiki/%5Bmeeting-minutes%5D-2022_07_31)
+ - [2022-08-09](https://github.com/postech-dao/near/wiki/%5Bmeeting-minutes%5D-2022_08_09)
 
 ## Research
 
