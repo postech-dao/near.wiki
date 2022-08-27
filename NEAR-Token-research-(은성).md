@@ -36,4 +36,5 @@
   - NEAR에서 제공하는 NFT 토큰 발행을 위한 표준 프로토콜. 이더리움의 ERC-721과 유사하다. (NEAR의 기존 NFT 표준은 NEP-4 였는데 NEP-178로 업데이트 되었음.)
   - https://nomicon.io/Standards/Tokens/NonFungibleToken/ApprovalManagement#1-simple-approval
 
- 
+ ## NEAR 토큰 생태계
+- https://tokenizedhq.com/near-nft-marketplace/
