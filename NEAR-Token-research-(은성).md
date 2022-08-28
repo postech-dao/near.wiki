@@ -36,5 +36,9 @@
   - NEAR에서 제공하는 NFT 토큰 발행을 위한 표준 프로토콜. 이더리움의 ERC-721과 유사하다. (NEAR의 기존 NFT 표준은 NEP-4 였는데 NEP-178로 업데이트 되었음.)
   - https://nomicon.io/Standards/Tokens/NonFungibleToken/ApprovalManagement#1-simple-approval
 
- ## NEAR 토큰 생태계
+ ## NEAR Token ecosystem
 - https://tokenizedhq.com/near-nft-marketplace/
+- NEAR protocol은 POS 방식의 컨센서스와 독자적인 "sharding" 기술을 통해서 계속해서 발전해 나가고 있다. 2022년의 경기 침체의 여파로 수많은 coin, token 시장이 큰 하락세를 보이고 있으나 NEAR의 생태계는 계속해서 많은 개발자들이 모여들고, 규모가 커지고 있는 추세이다.
+- NEAR NFT marketplace
+1. Paras ( https://paras.id/market )
+<img src="https://user-images.githubusercontent.com/105369802/187066522-41fe6a28-52c3-4d72-b65a-ac168c767251.png" width="60%" height="60%"/>
