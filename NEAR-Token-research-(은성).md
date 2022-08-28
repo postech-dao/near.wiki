@@ -36,9 +36,15 @@
   - NEAR에서 제공하는 NFT 토큰 발행을 위한 표준 프로토콜. 이더리움의 ERC-721과 유사하다. (NEAR의 기존 NFT 표준은 NEP-4 였는데 NEP-178로 업데이트 되었음.)
   - https://nomicon.io/Standards/Tokens/NonFungibleToken/ApprovalManagement#1-simple-approval
 
- ## NEAR Token ecosystem
-- https://tokenizedhq.com/near-nft-marketplace/
+ ## NEAR Token - https://tokenizedhq.com/near-nft-marketplace/
 - NEAR protocol은 POS 방식의 컨센서스와 독자적인 "sharding" 기술을 통해서 계속해서 발전해 나가고 있다. 2022년의 경기 침체의 여파로 수많은 coin, token 시장이 큰 하락세를 보이고 있으나 NEAR의 생태계는 계속해서 많은 개발자들이 모여들고, 규모가 커지고 있는 추세이다.
-- NEAR NFT marketplace
+
 1. Paras ( https://paras.id/market )
-<img src="https://user-images.githubusercontent.com/105369802/187066522-41fe6a28-52c3-4d72-b65a-ac168c767251.png" width="60%" height="60%"/>
+<img src="https://user-images.githubusercontent.com/105369802/187066522-41fe6a28-52c3-4d72-b65a-ac168c767251.png" width="80%" height="80%"/>
+
+ - "Paras"는 NEAR protocol 기반의 NFT를 판매하는 사이트 중 가장 규모가 큰 마켓으로 분당 1개 꼴로  활발히 거래가 일어난다. 당연히 거래 시 사용되는 화폐는 NEAR이다.  market place만 보면 opensea와 유사한 사이트처럼 보이지만 Paras는 단순히 마켓을 넘어서 다양한 서비스를 운영 중인다. PARAS는 특이하게 "PARAS" 라는 NEAR 기반의 자체 토큰을 발행하여 사용자가 이 토큰을 staking하면 거버넌스 참여, 로열티, 수수료 지급 등 다양한 혜택을 제공한다.
+ 
+<img src="https://user-images.githubusercontent.com/105369802/187070910-a010ad3e-c3e6-4d57-b53a-2ea2fad901d3.png" width="80%" height="80%"/>
+
+ -  또한 "PARAS COMIC" 이라는 웹툰 사이트를 운영하는데 정말 재미있는 점은 각 웹툰의 챕터를 일종의 토큰으로 만들어 판매한다. (이더리움으로 치면 ERC-1155 토큰과 비슷하다)
+
